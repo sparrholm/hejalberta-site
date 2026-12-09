@@ -33,9 +33,6 @@ a{color:#1E1B4B}a:hover{color:#E4572E}
 
 <section id="top" style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 28px; min-width: 0">
-<div style="align-self: flex-start; display: flex; align-items: center; gap: 10px; background: #FFFFFF; border: 1px solid #E8E3DA; border-radius: 999px; padding: 8px 16px 8px 10px; font-size: 14px; font-weight: 600">
-<span style="width: 12px; height: 12px; border-radius: 999px; background: #FFD66B; border: 2px solid #1E1B4B"></span>AI-revisorsassistent för revisionsbyråer
-</div>
 <h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 72px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.0">Vi automatiserade bokföringen. <span style="color: #E4572E">Nu är det revisionens tur.</span></h1>
 <p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3E3B5C; max-width: 580px">Alberta sköter granskningen och dokumentationen och fyller i akten i ditt revisionsprogram. Då kan du lägga tiden på det som kräver en revisor: att bedöma riskerna och kvalitetsgranska akten.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
@@ -237,16 +234,16 @@ a{color:#1E1B4B}a:hover{color:#E4572E}
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 56px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.0">Vill du träffa Alberta?</h2>
 <p style="margin: 0; font-size: 18px; line-height: 1.6">Vi öppnar för fler byråer steg för steg. Ställ dig på väntelistan, så hör vi av oss när det är din tur.</p>
 </div>
-<form style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px; min-width: 0">
+<form id="vantelista" action="https://docs.google.com/forms/d/e/1FAIpQLScVJzYOAX3XL1KGyDHLUDlfP5b2ulbdEfMod5jtpR-NW6eWVg/formResponse" method="POST" target="gf_sink" style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px; min-width: 0">
 <label for="byra" style="font-size: 14px; font-weight: 600">Byrå</label>
-<input id="byra" type="text" placeholder="Revisionsbyrån AB" style="font: inherit; font-size: 16px; padding: 16px 20px; border-radius: 999px; border: 0; color: #1E1B4B">
+<input id="byra" name="entry.678286640" type="text" required placeholder="Revisionsbyrån AB" style="font: inherit; font-size: 16px; padding: 16px 20px; border-radius: 999px; border: 0; color: #1E1B4B">
 <label for="epost" style="font-size: 14px; font-weight: 600">Din e-post</label>
 <div style="display: flex; flex-wrap: wrap; gap: 10px">
-<input id="epost" type="email" placeholder="namn@byran.se" style="flex: 1 1 220px; min-width: 0; font: inherit; font-size: 16px; padding: 16px 20px; border-radius: 999px; border: 0; color: #1E1B4B">
-<button type="button" style="font: inherit; font-size: 16px; font-weight: 700; padding: 16px 26px; border-radius: 999px; border: 0; background: #1E1B4B; color: #FFFFFF; cursor: pointer">Sätt mig på listan</button>
+<input id="epost" name="entry.554856120" type="email" required placeholder="namn@byran.se" style="flex: 1 1 220px; min-width: 0; font: inherit; font-size: 16px; padding: 16px 20px; border-radius: 999px; border: 0; color: #1E1B4B">
+<button type="submit" style="font: inherit; font-size: 16px; font-weight: 700; padding: 16px 26px; border-radius: 999px; border: 0; background: #1E1B4B; color: #FFFFFF; cursor: pointer">Sätt mig på listan</button>
 </div>
 <div style="font-size: 13px; line-height: 1.5">Vi använder bara uppgifterna för att höra av oss om Alberta. Läs mer i vår <a href="integritet.html" style="color: #FFFFFF">integritetspolicy</a>.</div>
-</form>
+<div id="vl-tack" hidden style="font-size: 18px; font-weight: 700; padding: 8px 0">Tack! Du står nu på väntelistan. Vi hör av oss.</div></form><iframe name="gf_sink" title="" hidden style="display:none"></iframe><script>document.getElementById("vantelista").addEventListener("submit",function(){var f=this;setTimeout(function(){f.querySelectorAll("label,input,button").forEach(function(e){e.style.display="none"});f.querySelector("#vl-tack").hidden=false;},300);});</script>
 </div>
 </section>
 
